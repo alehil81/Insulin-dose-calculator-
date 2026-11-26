@@ -1,7 +1,7 @@
-const CACHE="insulin-dose-calculator-v9";
+const CACHE="insulin-dose-calculator-v10";
 const ASSETS=[
- "./","./index.html","./styles.css?v=9","./insulin_app.js?v=9","./manifest.webmanifest",
- "./icon.svg","./icon-192.png?v=5","./icon-512.png?v=5","./apple-touch-icon.png?v=6"
+ "./","./index.html","./styles.css?v=9","./insulin_app.js?v=9","./manifest.webmanifest?v=10",
+ "./icon.svg?v=10","./icon-192.png?v=10","./icon-512.png?v=10","./apple-touch-icon.png?v=10"
 ];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));
